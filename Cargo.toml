@@ -1,0 +1,24 @@
+[package]
+name = "consult"
+version = "0.1.0"
+edition = "2024"
+description = "A unified terminal tool for project, project files, recent files, and recent directories management and navigation, powered by fzf."
+# authors = ["Hyesun <hellohyesun@outlook.com>"]
+# license = "MIT"
+repository = "https://github.com/sunhs/consult-fzf"
+readme = "README.md"
+keywords = [
+    "cli",
+    "fzf",
+    "project-management",
+    "recent-files",
+    "directory-navigation",
+]
+categories = ["command-line-utilities"]
+
+[dependencies]
+clap = { version = "4.0", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+directories = "5.0"
+dirs = "5.0"
